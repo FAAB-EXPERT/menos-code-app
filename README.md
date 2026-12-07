@@ -1,3 +1,4 @@
+<img width="1680" height="1033" alt="Capture d’écran 2026-12-07 à 01 12 13" src="https://github.com/user-attachments/assets/a8072130-c1f0-4539-b566-87ce0f50c828" />
 # menos-code (`menos-code-app-mac`)
 
 > **IDE Desktop léger, rapide et propulsé par l'IA** — Construit avec **Tauri v2** pour macOS.
