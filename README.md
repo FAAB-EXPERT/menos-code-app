@@ -1,4 +1,4 @@
-# menos-code (`menos-code-app-mac`)
+# menos-code (`menos-code-app-mac`)   **[Releases](https://github.com/FAAB-EXPERT/menos-code-app-mac/releases)** 
 
 > **IDE Desktop léger, rapide et propulsé par l'IA** — Construit avec **Tauri v2** pour macOS.
 
