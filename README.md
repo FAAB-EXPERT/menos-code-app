@@ -1,4 +1,3 @@
-<img width="1680" height="1033" alt="Capture d’écran 2026-12-07 à 01 12 13" src="https://github.com/user-attachments/assets/a8072130-c1f0-4539-b566-87ce0f50c828" />
 # menos-code (`menos-code-app-mac`)
 
 > **IDE Desktop léger, rapide et propulsé par l'IA** — Construit avec **Tauri v2** pour macOS.
@@ -68,3 +67,4 @@
 Offrir toute la puissance d'un environnement de développement moderne assisté par des agents IA directement en local, avec :
 - une **empreinte mémoire et CPU minimale** grâce au noyau Rust / WebView de Tauri v2 (accessible même sur des Mac anciens) ;
 - un **accès sécurisé** dès le lancement via **Google Sign-In (Firebase Authentication)** et une continuité de travail locale hors-ligne.
+<img width="1680" height="1033" alt="Capture d’écran 2026-12-07 à 01 12 13" src="https://github.com/user-attachments/assets/a8072130-c1f0-4539-b566-87ce0f50c828" />
