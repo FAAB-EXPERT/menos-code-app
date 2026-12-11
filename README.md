@@ -1,8 +1,7 @@
-# menos-code (`menos-code-app-mac`)   **[Releases](https://github.com/FAAB-EXPERT/menos-code-app-mac/releases)** 
+# menos-code (`menos-code-app`)
 
-> **IDE Desktop léger, rapide et propulsé par l'IA** — Construit avec **Tauri v2** pour macOS.
+> **IDE Desktop léger, rapide et propulsé par l'IA** — Construit avec **Tauri v2** pour **macOS**, **Windows** et **Linux**.
 
-<img width="2752" height="1536" alt="menos-code" src="https://github.com/user-attachments/assets/b5e821af-0dfb-4388-a2f3-34820059f851" />
 ---
 
 ## Quoi ?
@@ -14,9 +13,7 @@
 - **Terminal intégré natif** et **pilotage d'agents IA en ligne de commande (CLI)** (Gemini CLI, Mistral Vibe, Codex, Claude Code, Antigravity) sans ralentir la machine.
 - **Authentification Google Sign-In requise au premier lancement** : l'accès à l'espace de travail s'active après connexion avec votre compte Google ; une fois authentifié, votre session est persistée localement afin de vous permettre de travailler en local même en cas de coupure Internet temporaire.
 
-> *Ce dépôt public (`menos-code-app-mac`) est dédié uniquement à la distribution du binaire macOS compilé (aucun code source).*
-
-<img width="1680" height="1033" alt="Capture d’écran 2026-12-07 à 01 07 36" src="https://github.com/user-attachments/assets/e58e9c0f-829c-4afa-a9c9-02767c346575" />
+> *Ce dépôt public (`menos-code-app`) est dédié uniquement à la distribution des binaires compilés (aucun code source).*
 
 ---
 
@@ -38,11 +35,14 @@
 
 ## Où ?
 
-- **Téléchargement officiel :** disponible directement dans l'onglet **[Releases](https://github.com/FAAB-EXPERT/menos-code-app-mac/releases)** à droite de ce dépôt GitHub (`FAAB-EXPERT/menos-code-app-mac`).
-- **Plateforme :** macOS (**macOS 12+** sur Mac **Intel** et compatible **Apple Silicon** via Rosetta 2 / universel).
+- **Téléchargement officiel :** disponible directement dans l'onglet **[Releases](https://github.com/FAAB-EXPERT/menos-code-app/releases)** à droite de ce dépôt GitHub (`FAAB-EXPERT/menos-code-app`).
+- **Plateformes prises en charge :**
+  - **macOS Apple Silicon** (`aarch64-apple-darwin`) : `.dmg`
+  - **macOS Intel** (`x86_64-apple-darwin`, macOS 12+) : `.dmg`
+  - **Windows 64-bit** (`x86_64-pc-windows-msvc`) : `.exe` (installateur NSIS) et `.msi` (FR / EN)
+  - **Linux 64-bit** (`x86_64-unknown-linux-gnu`) : `.deb` et `.AppImage`
 
 ---
-<img width="1680" height="1033" alt="Capture d’écran 2026-12-07 à 01 05 16" src="https://github.com/user-attachments/assets/5f96a271-a9a0-4d51-b5db-467fd930062f" />
 
 ## Quand ?
 
@@ -50,21 +50,26 @@
 
 ---
 
-## Comment ? (Guide d'installation sur macOS)
+## Comment ? (Guide d'installation)
 
-1. Rendez-vous dans l'onglet **[Releases](https://github.com/FAAB-EXPERT/menos-code-app-mac/releases)** et téléchargez le fichier d'installation **`menos-code_1.0.0_x64.dmg`** (ou `.zip`).
-2. Double-cliquez sur le fichier `.dmg` téléchargé pour monter l'image disque.
-3. Glissez l'application **`menos-code.app`** dans le dossier **`Applications`**.
-4. Lors du premier lancement, si macOS affiche une alerte concernant un développeur non identifié :
-   - Ouvrez **Réglages Système > Confidentialité et sécurité** ;
-   - Cliquez sur **« Ouvrir quand même »** en face du message concernant `menos-code`.
-5. Sur l'écran d'accueil, cliquez sur **« Se connecter avec Google »**, sélectionnez votre compte Gmail dans votre navigateur et validez pour débloquer l'IDE.
+### macOS (Apple Silicon & Intel)
+1. Téléchargez **`menos-code_1.0.0_aarch64.dmg`** (Apple Silicon M1/M2/M3/M4) ou **`menos-code_1.0.0_x64.dmg`** (Mac Intel) depuis **[Releases](https://github.com/FAAB-EXPERT/menos-code-app/releases)**.
+2. Ouvrez l'image disque `.dmg` et glissez **`menos-code.app`** dans **`Applications`**.
+3. Si macOS affiche une alerte développeur non identifié au premier lancement : ouvrez **Réglages Système > Confidentialité et sécurité** et cliquez sur **« Ouvrir quand même »**.
+
+### Windows 64-bit
+1. Téléchargez **`menos-code_1.0.0_x64-setup.exe`** (ou **`menos-code_1.0.0_x64_fr-FR.msi`** / **`en-US.msi`**) depuis **[Releases](https://github.com/FAAB-EXPERT/menos-code-app/releases)**.
+2. Lancez l'installateur et suivez l'assistant.
+
+### Linux 64-bit
+- **Debian / Ubuntu (`.deb`) :** `sudo dpkg -i menos-code_1.0.0_amd64.deb`
+- **AppImage (universel) :** `chmod +x menos-code_1.0.0_amd64.AppImage && ./menos-code_1.0.0_amd64.AppImage`
+
+### Première connexion
+- Sur l'écran d'accueil, cliquez sur **« Se connecter avec Google »**, choisissez votre compte Gmail dans le navigateur et validez pour débloquer l'IDE.
 
 ---
 
 ## Pourquoi ?
 
-Offrir toute la puissance d'un environnement de développement moderne assisté par des agents IA directement en local, avec :
-- une **empreinte mémoire et CPU minimale** grâce au noyau Rust / WebView de Tauri v2 (accessible même sur des Mac anciens) ;
-- un **accès sécurisé** dès le lancement via **Google Sign-In (Firebase Authentication)** et une continuité de travail locale hors-ligne.
-<img width="1680" height="1033" alt="Capture d’écran 2026-12-07 à 01 12 13" src="https://github.com/user-attachments/assets/a8072130-c1f0-4539-b566-87ce0f50c828" />
+Offrir toute la puissance d'un environnement de développement moderne assisté par des agents IA directement en local sur **macOS, Windows et Linux**, avec une empreinte mémoire minimale et un accès sécurisé via **Google Sign-In (Firebase Authentication)**.
