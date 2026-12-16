@@ -1,10 +1,4 @@
-# menos-code (`menos-code-app`)
 
-> **IDE Desktop léger, rapide et propulsé par l'IA** — Construit avec **Tauri v2** pour **macOS**, **Windows** et **Linux**.
-
----
-
-## Quoi ?
 
 **menos-code** est un environnement de développement intégré (IDE) desktop conçu avec **Tauri v2**, pensé pour offrir une expérience fluide, réactive et à très faible empreinte mémoire :
 
