@@ -1,4 +1,4 @@
-# menos-code (`menos-code-app`)
+
 
 > **IDE Desktop léger, rapide et propulsé par l'IA** — Construit avec **Tauri v2** pour **macOS**, **Windows** et **Linux**.
 
